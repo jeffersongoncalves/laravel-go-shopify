@@ -2,6 +2,10 @@
 
 # Laravel Go Shopify
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-shopify?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-shopify/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-shopify/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-shopify/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-shopify?style=flat-square)](LICENSE.md)
+
 Shopify Admin API client (REST + GraphQL) for [Laravel for Go](https://laravel.com/go), built on the framework's HTTP client, so `httpclienttest` fakes work in your tests.
 
 Go port of [jeffersongoncalves/laravel-shopify](https://github.com/jeffersongoncalves/laravel-shopify).
